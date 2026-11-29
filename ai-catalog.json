@@ -87,7 +87,7 @@
     {
       "path": "/cooperation/",
       "method": "GET",
-      "description": "Информация о сотрудничестве и партнёрстве",
+      "description": "Мастерская: принципы работы студии",
       "contentType": "text/html",
       "language": "ru"
     },
@@ -101,14 +101,14 @@
     {
       "path": "/share/",
       "method": "GET",
-      "description": "Как поддержать проекты студии",
+      "description": "Оценки, отзывы и рассказы о проектах",
       "contentType": "text/html",
       "language": "ru"
     },
     {
       "path": "/requisites/",
       "method": "GET",
-      "description": "Реквизиты для финансовой поддержки",
+      "description": "Реквизиты юридического лица",
       "contentType": "text/html",
       "language": "ru"
     },
@@ -146,7 +146,7 @@
     {
       "platform": "github",
       "url": "https://github.com/Chutkoy"
-    }
+    },
     {
       "platform": "telegram",
       "url": "https://telegram.me/ChestnyyEyb"
@@ -165,7 +165,7 @@
     }
   ],
   "metadata": {
-    "lastModified": "2026-11-26",
+    "lastModified": "2026-11-29",
     "language": "ru",
     "country": "RU",
     "keywords": [
