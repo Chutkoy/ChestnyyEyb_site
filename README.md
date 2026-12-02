@@ -55,7 +55,7 @@
 ├── README.md               # Этот файл
 ├── about/                  # О компании
 ├── contacts/               # Контакты
-├── cooperation/            # Сотрудничество
+├── cooperation/            # Мастерская
 ├── copyright/              # Копирайт
 ├── development/            # Разработка
 ├── privacy/                # Политика конфиденциальности
