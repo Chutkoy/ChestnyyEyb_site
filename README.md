@@ -2,7 +2,21 @@
 
 Исходный код официального сайта инди-студии разработки мобильных игр и приложений **«Честный Эйб»**.
 
-**Живая версия:** [https://chestnyyeyb.ru/](https://chestnyyeyb.ru/)
+**Живая версия:** [chestnyyeyb.ru](https://chestnyyeyb.ru/)
+
+<div align="center">
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?logo=github)
+![PageSpeed](https://img.shields.io/badge/PageSpeed-100%2F100-brightgreen)
+![AI Ready](https://img.shields.io/badge/AI_Friendly-llms.txt-blue)
+
+</div>
+
+---
 
 ## 🛹 О студии
 
@@ -12,37 +26,36 @@
 
 ## 🎮 Проекты
 
-*   **HeroSkAge (В разработке):** Главная игра студии. Вселенная уличных экстремалов (скейтборды, BMX, ролики). Герои противостоят злой корпорации `Eidovyrex`.
-*   **Рассказы дядюшки Эйба:** Читалка коротких авторских рассказов.
-    *   [Google Play](https://play.google.com/store/apps/details?id=com.gameeyb.uncleabestories)
-    *   [RuStore](https://www.rustore.ru/catalog/app/com.gameeyb.uncleabestories)
-    *   [GetApps](https://global.app.mi.com/details?id=com.gameeyb.uncleabestories)
-*   **КвадроТактика:** Тактическая игра в кубики.
-    *   [Google Play](https://play.google.com/store/apps/details?id=com.gameeyb.quadrotactics)
-    *   [RuStore](https://www.rustore.ru/catalog/app/com.gameeyb.quadrotactics)
-    *   [GetApps](https://global.app.mi.com/details?id=com.gameeyb.quadrotactics)
+- **HeroSkAge (В разработке):** Главная игра студии. Вселенная уличных экстремалов (скейтборды, BMX, ролики). Герои противостоят злой корпорации `Eidovyrex`.
+- **Рассказы дядюшки Эйба:** Читалка коротких авторских рассказов.
+  - [Google Play](https://play.google.com/store/apps/dev?id=6551827899764541510)
+  - [RuStore](https://www.rustore.ru/catalog/developer/9qrgofwk)
+  - [GetApps](https://global.app.mi.com/developer?id=1156139)
+- **КвадроТактика:** Тактическая игра в кубики.
+  - [Google Play](https://play.google.com/store/apps/dev?id=6551827899764541510)
+  - [RuStore](https://www.rustore.ru/catalog/developer/9qrgofwk)
+  - [GetApps](https://global.app.mi.com/developer?id=1156139)
 
 ## 🛠 Технологии
 
 Сайт написан на чистом стеке без тяжёлых фреймворков для максимальной производительности и SEO:
 
-*   **HTML5**
-*   **CSS3** (Vanilla)
-*   **JavaScript** (Vanilla, ES5-совместимый для широкой поддержки)
-*   **Шрифты:** `.woff2` (единственный формат)
+- **HTML5**
+- **CSS3** (Vanilla)
+- **JavaScript** (Vanilla, ES5-совместимый для широкой поддержки)
+- **Шрифты:** `.woff2` (единственный формат)
 
 ## ✨ Ключевые особенности
 
-*   **Производительность:** 100/100 в PageSpeed Insights на десктопе, 98/100 на мобильных. Оптимизация шрифтов (`.woff2`, `preload`, `font-display: swap`), `lazy loading` изображений, критический CSS.
-*   **Доступность (a11y):** Skip-link, `aria-label`, видимый фокус, поддержка `prefers-reduced-motion`, `prefers-contrast`, `forced-colors`. Отдельные файлы `a11y.css` и `a11y.js`.
-*   **SEO:** Микроразметка `Organization`, `sitemap.xml`, `robots.txt`, `canonical`, Open Graph, Twitter Cards.
-*   **AI-дружелюбность:** `llms.txt` для LLM по спецификации llmstxt.org, разрешение AI-краулеров в `robots.txt`.
-*   **Безопасность:** Content Security Policy (CSP) и Referrer-Policy через meta-теги на всех страницах, принудительный HTTPS (Enforce HTTPS в настройках GitHub Pages), gzip-сжатие и кэширование на стороне GitHub Pages. Cookie-баннер с отложенной загрузкой Google Analytics.
-*   **PWA-основа:** `manifest.json` с иконками, `theme-color`, `shortcuts`.
+- ⚡ **Производительность:** 100/100 в PageSpeed Insights на десктопе, 98/100 на мобильных. Оптимизация шрифтов (`.woff2`, `preload`, `font-display: swap`), `lazy loading` изображений, критический CSS.
+- 🌐 **Доступность (a11y):** Skip-link, `aria-label`, видимый фокус, поддержка `prefers-reduced-motion`, `prefers-contrast`, `forced-colors`. Отдельные файлы `a11y.css` и `a11y.js`.
+- 🔍 **SEO и AI:** Микроразметка Schema.org (`Organization`), `sitemap.xml`, `robots.txt`, `canonical`, Open Graph, Twitter Cards и современный `llms.txt` для LLM-краулеров.
+- 🛡️ **Безопасность:** Строгий Content Security Policy (CSP) и Referrer-Policy через meta-теги на всех страницах, принудительный HTTPS (Enforce HTTPS в настройках GitHub Pages), gzip-сжатие и кэширование. Cookie-баннер с отложенной загрузкой Google Analytics.
+- 📱 **PWA-основа:** `manifest.json` с иконками, `theme-color`, `shortcuts`.
 
 ## 📁 Структура проекта
 
-```
+```text
 .
 ├── index.html              # Главная страница
 ├── 404.html                # Страница ошибки 404
@@ -90,15 +103,15 @@
 python -m http.server 8000
 ```
 
-Затем откройте [http://localhost:8000](http://localhost:8000) в браузере.
+Затем откройте http://localhost:8000 в браузере.
 
 ## 📄 Лицензия
 
-*   **Код** распространяется под лицензией **MIT** — см. файл [LICENSE](LICENSE).
-*   **Контент** (тексты, изображения, персонажи, логотипы, истории) является интеллектуальной собственностью ООО «Честный Эйб» и защищён авторским правом. Подробнее — в файле [NOTICE.md](NOTICE.md) и на странице [Копирайт](https://chestnyyeyb.ru/copyright/).
+- **Код** распространяется под лицензией **MIT** — см. файл [LICENSE](LICENSE).
+- **Контент** (тексты, изображения, персонажи, логотипы, истории) является интеллектуальной собственностью ООО «Честный Эйб» и защищён авторским правом. Подробнее — в файле [NOTICE.md](NOTICE.md) и на странице [Копирайт](https://chestnyyeyb.ru/copyright/).
 
 ## 📬 Контакты
 
-*   **Email:** [lincoln@chestnyyeyb.ru](mailto:lincoln@chestnyyeyb.ru)
-*   **Telegram:** [@ChestnyyEyb](https://telegram.me/ChestnyyEyb)
-*   **Сайт:** [https://chestnyyeyb.ru/](https://chestnyyeyb.ru/)
+- **Email:** [lincoln@chestnyyeyb.ru](mailto:lincoln@chestnyyeyb.ru)
+- **Telegram:** [@ChestnyyEyb](https://t.me/ChestnyyEyb)
+- **Сайт:** [chestnyyeyb.ru](https://chestnyyeyb.ru/)
