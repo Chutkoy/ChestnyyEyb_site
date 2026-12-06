@@ -12,7 +12,7 @@
 
 > [!IMPORTANT]
 > **Без конвейера. С душой.**  
-> Моя независимая студия: код, пиксель-арты, сюжеты и игры — всё создаётся мной, с вниманием к каждой детали.
+> Моя независимая студия: код, пиксель-арт, сюжеты и письма — всё создаётся лично мной, с вниманием к каждой детали.
 
 Исходный код официального сайта инди-студии мобильных игр и приложений **«Честный Эйб»**.  
 🔗 Живая версия: [chestnyyeyb.ru](https://chestnyyeyb.ru)
@@ -34,8 +34,10 @@
 | Проект | Платформа | Статус | Магазин |
 | :--- | :---: | :---: | :--- |
 | **HeroSkAge** | Android | 🚧 `В разработке` | — |
-| **Рассказы дядюшки Эйба** | Android | ✅ `Релиз` | [Google Play](#) · [RuStore](#) · [GetApps](#) |
-| **КвадроТактика** | Android | ✅ `Релиз` | [Google Play](#) · [RuStore](#) · [GetApps](#) |
+| **Рассказы дядюшки Эйба** | Android | ✅ `Релиз` | [Google Play](https://play.google.com/store/apps/details?id=com.gameeyb.uncleabestories) · [RuStore](https://www.rustore.ru/catalog/app/com.gameeyb.uncleabestories) · [GetApps](https://global.app.mi.com/details?id=com.gameeyb.uncleabestories) |
+| **КвадроТактика** | Android | ✅ `Релиз` | [Google Play](https://play.google.com/store/apps/details?id=com.gameeyb.quadrotactics) · [RuStore](https://www.rustore.ru/catalog/app/com.gameeyb.quadrotactics) · [GetApps](https://global.app.mi.com/details?id=com.gameeyb.quadrotactics) |
+
+*(Примечание: ссылки на GetApps ведут на общий каталог. Если у вас есть прямые ссылки на карточки приложений, их можно легко подставить вместо `https://global.appgallery.com/`)*
 
 ---
 
