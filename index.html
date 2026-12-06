@@ -77,6 +77,31 @@
       type="font/woff2"
       crossorigin
     />
+    <style>
+      * { margin: 0; padding: 0; }
+      html, body { height: 100%; background: #252729; overflow: auto; }
+      a { text-decoration: none; }
+      ul { margin: 0; padding: 0; }
+      h1, h2, h3, h4, h5, h6, p { margin: 0; }
+      .page { display: flex; flex-direction: column; min-height: 100%; margin: 0 auto; color: #d5d5d5; background-image: url(./images/Skate_89.svg); background-repeat: no-repeat; background-size: cover; background-position: top center; }
+      .container { max-width: 1920px; width: 100%; padding-left: 120px; padding-right: 120px; box-sizing: border-box; margin: 0 auto; }
+      .header { width: 100%; }
+      .header__wrapper { display: flex; align-items: center; justify-content: space-between; padding-top: 38px; box-sizing: border-box; }
+      .header__logo { width: 250px; fill: #d5d5d5; display: block; }
+      .main { width: 100%; }
+      .main__wrapper { min-height: calc(100dvh - 160px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding-top: 5px; padding-bottom: 10px; box-sizing: border-box; position: relative; gap: 15px; }
+      .main__inner { display: flex; align-items: center; gap: 110px; transform: translateY(-10%); }
+      .main__image-l { width: 275px; height: auto; display: block; }
+      .main__image-c { width: 325px; height: auto; display: block; }
+      .main__image-r { width: 250px; height: auto; display: block; }
+      .main__image-l svg, .main__image-c svg, .main__image-r svg { width: 100%; height: 100%; display: block; fill: #d5d5d5; }
+      .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+      @media screen and (max-width: 1440px) { .container { padding-left: 40px; padding-right: 40px; } }
+      @media screen and (max-width: 1220px) { .main__inner { width: 100%; justify-content: space-between; gap: 50px; } }
+      @media screen and (max-width: 960px) { .header__wrapper { justify-content: center; flex-direction: column; gap: 30px; } .main__wrapper { min-height: initial; padding-top: 40px; padding-bottom: 40px; gap: 40px; } }
+      @media screen and (max-width: 768px) { .container { padding-left: 20px; padding-right: 20px; } }
+      @media screen and (max-width: 767px) { .header__logo { width: 260px; } .main__inner { flex-direction: column; transform: none; } .main__image-l, .main__image-c, .main__image-r { width: 300px; } }
+    </style>
 
     <link
       type="image/x-icon"
