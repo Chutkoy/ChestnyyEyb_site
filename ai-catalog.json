@@ -15,7 +15,7 @@
       "stores": {
         "RuStore": "https://www.rustore.ru/catalog/app/com.gameeyb.uncleabestories",
         "Google Play": "https://play.google.com/store/apps/details?id=com.gameeyb.uncleabestories",
-        "GetApps": "https://apps.mi.com/details?id=com.gameeyb.uncleabestories"
+        "GetApps": "https://global.app.mi.com/details?id=com.gameeyb.uncleabestories"
       },
       "description": "Минималистичное и уютное приложение для ценителей качественных коротких рассказов. Коллекция авторских произведений в жанрах фантастики, фэнтези, ужасов и уникальных «присторий». Особенности: поддержка тем оформления (светлая, тёмная, сепия), конфиденциальность данных, система достижений, автосохранение прогресса и адаптивный интерфейс для комфортного чтения без рекламы внутри текста."
     },
@@ -28,7 +28,7 @@
       "stores": {
         "RuStore": "https://www.rustore.ru/catalog/app/com.gameeyb.quadrotactics",
         "Google Play": "https://play.google.com/store/apps/details?id=com.gameeyb.quadrotactics",
-        "GetApps": "https://apps.mi.com/details?id=com.gameeyb.quadrotactics"
+        "GetApps": "https://global.app.mi.com/details?id=com.gameeyb.quadrotactics"
       },
       "description": "Штабная тактическая игра в кубики. Карта боевых действий 20×15, где выпавшие числа диктуют форму подкрепления. Игрок расширяет зону контроля квадрат за квадратом, просчитывая ходы против ИИ, чья тактика меняется от хаотичного натиска до хладнокровного блицкрига. Особенности: полностью автономный режим (офлайн), автосохранение каждого манёвра и полное погружение в атмосферу стратегических учений."
     },
