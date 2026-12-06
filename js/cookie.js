@@ -83,7 +83,7 @@ function acceptCookies() {
 }
 
 function declineCookies() {
-  setCookie("cookieConsent", "false");
+  setCookie("cookieConsent", "false", 365);
   deleteCookie("_ga");
   deleteCookie("_ga_G-1P81G0D66K");
   deleteCookie("_gid");
@@ -113,17 +113,23 @@ function prepareConsentBanner() {
     title.appendChild(notice);
   }
 
-  var buttons = banner.querySelectorAll("button");
-  buttons.forEach(function (button, index) {
-    button.setAttribute("type", "button");
-    if (index === 0) {
-      button.setAttribute("aria-label", "Принять cookie и включить аналитику");
-      button.addEventListener("click", acceptCookies);
-    } else {
-      button.setAttribute("aria-label", "Отклонить cookie");
-      button.addEventListener("click", declineCookies);
-    }
-  });
+  var acceptButton = banner.querySelector('[data-action="accept"]');
+  var declineButton = banner.querySelector('[data-action="decline"]');
+
+  if (acceptButton) {
+    acceptButton.setAttribute("type", "button");
+    acceptButton.setAttribute(
+      "aria-label",
+      "Принять cookie и включить аналитику"
+    );
+    acceptButton.addEventListener("click", acceptCookies);
+  }
+
+  if (declineButton) {
+    declineButton.setAttribute("type", "button");
+    declineButton.setAttribute("aria-label", "Отклонить cookie");
+    declineButton.addEventListener("click", declineCookies);
+  }
 
   var first = document.body.firstChild;
   var skip = document.querySelector(".skip-link");
