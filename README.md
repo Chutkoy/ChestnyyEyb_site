@@ -35,9 +35,10 @@
 
 | Проект | Платформа | Статус | Магазин |
 | :--- | :---: | :---: | :--- |
-| **HeroSkAge** | Android | 🚧 `В разработке` | — |
 | **Рассказы дядюшки Эйба** | Android | ✅ `Релиз` | [Google Play](https://play.google.com/store/apps/details?id=com.gameeyb.uncleabestories) · [RuStore](https://www.rustore.ru/catalog/app/com.gameeyb.uncleabestories) · [GetApps](https://global.app.mi.com/details?id=com.gameeyb.uncleabestories) |
 | **КвадроТактика** | Android | ✅ `Релиз` | [Google Play](https://play.google.com/store/apps/details?id=com.gameeyb.quadrotactics) · [RuStore](https://www.rustore.ru/catalog/app/com.gameeyb.quadrotactics) · [GetApps](https://global.app.mi.com/details?id=com.gameeyb.quadrotactics) |
+| **HeroSkAge** | Android | 🚧 `В разработке` | — |
+| **НомерСлово** | Android | 🚧 `В разработке` | — |
 
 ---
 
